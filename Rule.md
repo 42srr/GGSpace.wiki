@@ -36,3 +36,24 @@ Body는 Header에서 표현할 수 없는 상세한 내용, 필요 없다면 생
 Footer는 이슈 참조 Issues #1234와 같이 작성
 
 참고 : https://velog.io/@chojs28/Git-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EA%B7%9C%EC%B9%99
+
+
+# Branch
+1. main
+- 운영 및 유저 배포
+
+2. develop
+- 다음 버전 준비
+
+3. feature
+- 다음 버전 준비할 기능
+- 기능 완성시 develop으로 머지
+- 이름 : feature/기능명
+
+4. release
+- 버전 출시 전 테스트 및 QA
+- 완성 시 develop, main에 머지
+
+5. hotfix
+- 메인에서 버그 발생시 수정
+- 완료시 develop, main에 머지
